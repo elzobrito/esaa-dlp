@@ -1,0 +1,28 @@
+# Private records and local work areas
+.roadmap/
+.work/
+.claude/
+.motor-IA/
+.conversation-esaa/
+provas-*/
+documentacao-tecnica/
+docs/qa/
+AGENTS.md
+*.pdf
+*.docx
+*RASCUNHO*
+.env
+.env.*
+*.pem
+*.key
+
+# Interpreter and generated traces
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+*.log
+*.jsonl
+tests/results/audit/
+tests/results/partial/
